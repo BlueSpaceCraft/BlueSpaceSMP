@@ -1,6 +1,1 @@
-{
-  "builder": { "name": "PrismGlow", "skin": "PrismGlow" },
-  "pvp": { "name": "Thor_Advait", "skin": "Thor_Advait" },
-  "explorer": { "name": "SidistiC07", "skin": "SidistiC07" },
-  "economy": { "name": "ATRAPomegranate", "skin": "ATRAPomegranate" }
-}
+{"builder":{"name":"ATRAPomegranate","skin":"4748c4e7e7e7fba651d730fa694857b9948299dc8fb87225f2862e58c4e99144"},"pvp":{"name":"Thor_Advait","skin":"Thor_Advait"},"explorer":{"name":"SidistiC07","skin":"SidistiC07"},"economy":{"name":"ATRAPomegranate","skin":"ATRAPomegranate"}}
