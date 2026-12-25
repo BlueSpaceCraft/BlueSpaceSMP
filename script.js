@@ -154,11 +154,7 @@ async function loadTopPlayers() {
 
             if (nameEl) nameEl.textContent = name;
             if (imgEl) {
-                imgEl.onerror = () => {
-                    imgEl.onerror = null;
-                    imgEl.src = `https://mc-heads.net/avatar/${encodeURIComponent(skin)}/100`;
-                };
-                imgEl.src = `images/skin/${encodeURIComponent(name)}.png`;
+                imgEl.src = `https://mc-heads.net/avatar/${encodeURIComponent(skin)}/100`;
             }
         });
     } catch (err) {
