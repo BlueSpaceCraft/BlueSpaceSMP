@@ -19,7 +19,7 @@ const OFFICIALS = [
         name: "ATRA",
         ign: "ATRAPomegranate",
         skin: "images/skin/ATRAPomegranate.png",
-        roles: ["Owner", "Web Developer"]
+        roles: ["Owner"]
     },
     {
         name: "D22",
