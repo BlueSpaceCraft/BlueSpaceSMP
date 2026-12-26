@@ -407,12 +407,26 @@ nav a:hover {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 24px;
+    align-items: stretch;
 }
 
 .feature-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     max-width: 1120px;
     margin: 0 auto;
+    align-items: stretch;
+}
+
+.feature-grid > .card {
+    height: 100%;
+    margin-top: 0;
+    transform: none !important;
+    animation: none !important;
+    transition: opacity 0.45s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-grid > .card:hover {
+    transform: translateY(-6px) !important;
 }
 
 .card,
@@ -770,14 +784,14 @@ nav a:hover {
 
 .hidden {
     opacity: 0;
-    transform: translateY(55px) scale(0.97);
-    filter: blur(4px);
-    transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.85s ease;
+    transform: none;
+    filter: blur(2px);
+    transition: opacity 0.6s ease, filter 0.6s ease;
 }
 
 .show {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: none;
     filter: blur(0);
 }
 
@@ -1169,18 +1183,4 @@ nav a:hover {
     height: 24px !important;
     border-radius: 4px;
     margin: 0;
-}
-/* Use the actual class name of your cards grid container */
-.features-grid,
-.why-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  align-items: stretch;
-}
-
-.features-grid > *,
-.why-grid > * {
-  margin-top: 0 !important;
-  height: 100%;
 }
