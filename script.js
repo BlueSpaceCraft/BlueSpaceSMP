@@ -135,27 +135,65 @@ async function loadServer() {
 }
 
 async function loadTopPlayers() {
+    const roles = ["builder", "pvp", "explorer", "economy"];
+
     try {
         const res = await fetch("top-players.json?t=" + Date.now());
         if (!res.ok) return;
         const data = await res.json();
 
-        const roles = ["builder", "pvp", "explorer", "economy"];
+        const leaderboards = data.leaderboards || {};
+
         roles.forEach((role) => {
+            // المركز الأول (البطاقة الرئيسية)
             const entry = data[role];
-            if (!entry) return;
+            if (entry) {
+                const name = typeof entry === "string" ? entry : entry.name;
+                const skin = typeof entry === "string" ? entry : (entry.skin || entry.name);
+                const nameEl = document.getElementById(`name-${role}`);
+                const imgEl = document.getElementById(`img-${role}`);
 
-            const name = typeof entry === "string" ? entry : entry.name;
-            const skin = typeof entry === "string" ? entry : (entry.skin || entry.name);
-            if (!name) return;
-
-            const nameEl = document.getElementById(`name-${role}`);
-            const imgEl = document.getElementById(`img-${role}`);
-
-            if (nameEl) nameEl.textContent = name;
-            if (imgEl) {
-                imgEl.src = `https://mc-heads.net/avatar/${encodeURIComponent(skin)}/100`;
+                if (name && nameEl) nameEl.textContent = name;
+                if (skin && imgEl) {
+                    imgEl.src = `https://mc-heads.net/avatar/${encodeURIComponent(skin)}/100`;
+                }
             }
+
+            // المراكز من 2 إلى 5 تحت كل بطاقة مباشرة
+            const listEl = document.getElementById(`lb-${role}`);
+            if (!listEl) return;
+
+            const ranked = Array.isArray(leaderboards[role]) ? leaderboards[role] : [];
+            let html = "";
+
+            for (let i = 0; i < 4; i++) {
+                const rank = i + 2; // 2, 3, 4, 5
+                const item = ranked[i];
+
+                if (item && (typeof item === "string" || item.name)) {
+                    const rName = typeof item === "string" ? item : item.name;
+                    const rSkin = typeof item === "string" ? item : (item.skin || item.name);
+                    const rVal = typeof item === "object" && item.value ? item.value : "";
+
+                    html += `
+                        <div class="mini-lb-row">
+                            <span class="mini-lb-rank">#${rank}</span>
+                            <img class="mini-lb-avatar" src="https://mc-heads.net/avatar/${encodeURIComponent(rSkin)}/48" alt="${rName}">
+                            <span class="mini-lb-name">${rName}</span>
+                            ${rVal ? `<span class="mini-lb-value">${rVal}</span>` : ""}
+                        </div>
+                    `;
+                } else {
+                    html += `
+                        <div class="mini-lb-row empty">
+                            <span class="mini-lb-rank">#${rank}</span>
+                            <span class="mini-lb-name">-</span>
+                        </div>
+                    `;
+                }
+            }
+
+            listEl.innerHTML = html;
         });
     } catch (err) {
         console.error("Failed to load top players:", err);
@@ -163,16 +201,19 @@ async function loadTopPlayers() {
 }
 
 function revealSections() {
-    const sections = document.querySelectorAll("section");
+    const sections = document.querySelectorAll("section:not(.hero)");
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
             if (entry.isIntersecting) {
                 entry.target.classList.add("show");
+            } else {
+                entry.target.classList.remove("show");
             }
         });
     }, {
-        threshold: 0.12
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
     });
 
     sections.forEach((section) => {
@@ -184,6 +225,7 @@ function revealSections() {
 function initGallery() {
     const preview = document.getElementById("galleryPreview");
     const items = document.querySelectorAll(".gallery-item");
+    const grid = document.querySelector(".gallery-grid");
 
     if (!preview || !items.length) {
         return;
@@ -196,6 +238,15 @@ function initGallery() {
             preview.src = item.dataset.image;
         });
     });
+
+    if (grid) {
+        grid.addEventListener("wheel", (e) => {
+            if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                e.preventDefault();
+                grid.scrollLeft += e.deltaY;
+            }
+        }, { passive: false });
+    }
 }
 
 function buildOfficialCard(official) {
