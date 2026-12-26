@@ -1,228 +1,370 @@
 <!DOCTYPE html>
-<!-- saved from url=(0056)https://bluespacenetwork.github.io/BluespaceSMP/#gallery -->
 <html lang="en" style="scroll-behavior: smooth;">
-    <script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script>
-    <script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script>
-    <script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <style id="stndz-custom-css"></style>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Blue Space Craft is a 24/7 Java and Bedrock Minecraft SMP with economy, jobs, quests, crates, PvP, events, and a friendly survival community.">
         <meta name="theme-color" content="#08131f">
         <title>Blue Space Craft SMP</title>
-        <link rel="icon" href="https://bluespacenetwork.github.io/BluespaceSMP/images/branding/favicon.ico">
+        <link rel="icon" href="./images/logo.png">
         <link rel="preconnect" href="https://fonts.googleapis.com/">
         <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+        <link href="css/theme.css" rel="stylesheet" type="text/css">
         <link href="./Blue Space Craft SMP_files/css2" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
-        <style>/* Server Logo Styling */.server-logo { max-width: 250px; width: 100%; height: auto; filter: drop-shadow(none); box-shadow: none; text-shadow: none; margin-bottom: 20px; } /* IP Modal Styles */.ip-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1000; align-items: center; justify-content: center; } .ip-modal.active { display: flex; } .ip-modal-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.7); cursor: pointer; } .ip-modal-content { position: relative; background: #0a1628; border-radius: 12px; padding: 50px 40px 40px 40px; max-width: 600px; width: 90%; z-index: 1001; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8); animation: slideUp 0.3s ease-out; } @keyframes slideUp { from {  opacity: 0;  transform: translateY(30px); }  to {  opacity: 1;  transform: translateY(0); } } .modal-close { position: absolute; top: 12px; right: 15px; background: none; border: none; color: #a0aec0; font-size: 28px; cursor: pointer; padding: 0; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; transition: color 0.2s; z-index: 1002; } .modal-close:hover { color: #fff; } @media (max-width: 768px) { .ip-modal-content {  padding: 45px 20px 30px 20px; }  .ip-grid {  grid-template-columns: 1fr !important; }  .server-logo {  max-width: 150px; } }</style>
+        <style>
+            /* Server Logo Styling */
+            .server-logo {
+                max-width: 250px;
+                width: 100%;
+                height: auto;
+                filter: drop-shadow(none);
+                box-shadow: none;
+                text-shadow: none;
+                margin-bottom: 20px;
+            }
+            /* IP Modal Styles */
+            .ip-modal {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: 1000;
+                align-items: center;
+                justify-content: center;
+            }
+            .ip-modal.active {
+                display: flex;
+            }
+            .ip-modal-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.7);
+                cursor: pointer;
+            }
+            .ip-modal-content {
+                position: relative;
+                background: #0a1628;
+                border-radius: 12px;
+                padding: 50px 40px 40px 40px;
+                max-width: 600px;
+                width: 90%;
+                z-index: 1001;
+                box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+                animation: slideUp 0.3s ease-out;
+            }
+            @keyframes slideUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(30px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            .modal-close {
+                position: absolute;
+                top: 12px;
+                right: 15px;
+                background: none;
+                border: none;
+                color: #a0aec0;
+                font-size: 28px;
+                cursor: pointer;
+                padding: 0;
+                width: 30px;
+                height: 30px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: color 0.2s;
+                z-index: 1002;
+            }
+            .modal-close:hover {
+                color: #fff;
+            }
+            @media (max-width: 768px) {
+                .ip-modal-content {
+                    padding: 45px 20px 30px 20px;
+                }
+                .ip-grid {
+                    grid-template-columns: 1fr !important;
+                }
+                .server-logo {
+                    max-width: 150px;
+                }
+            }
+        </style>
         <script src="./Blue Space Craft SMP_files/gsap.min.js.download"></script>
-        <script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="22aae7a6-8399-485a-a14c-2517b4a64f09" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script>
-        <script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="22aae7a6-8399-485a-a14c-2517b4a64f09" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script>
         <script src="./Blue Space Craft SMP_files/ScrollTrigger.min.js.download"></script>
     </head>
-    <body __processed_e4700ee7-59ec-4833-ade3-9dc7de4c315b__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjMuMCIsInNjb3JlIjoyMDMwMDB9XQ==">
-        <div id="toast" role="status" aria-live="polite" bis_skin_checked="1"></div>
-        <div class="stars" aria-hidden="true" bis_skin_checked="1"></div>
+    <body>
+        <div id="toast" role="status" aria-live="polite"></div>
+        <div class="stars" aria-hidden="true"></div>
+
         <nav>
-            <a class="logo" href="https://bluespacenetwork.github.io/BluespaceSMP/#home" aria-label="Blue Space Craft home"> <img src="./images/logo.png" alt=""> <span>Blue Space Craft</span> </a>
+            <a class="logo" href="#home" aria-label="Blue Space Craft home">
+                <img src="./images/logo.png" alt="Blue Space Craft">
+                <span>Blue Space Craft</span>
+            </a>
             <ul>
-                <li>
-                    <a href="https://bluespacecraft.github.io/BlueSpaceSMP/#home">Home</a>
-                </li>
-                <li>
-                    <a href="https://bluespacecraft.github.io/BlueSpaceSMP/#status-section">Status</a>
-                </li>
-                <li>
-                    <a href="https://bluespacecraft.github.io/BlueSpaceSMP/#about">About</a>
-                </li>
-                <li>
-                    <a href="https://bluespacecraft.github.io/BlueSpaceSMP/#gallery">Gallery</a>
-                </li>
-                <li>
-                    <a href="https://bluespacecraft.github.io/BlueSpaceSMP/#officials">Officials</a>
-                </li>
-                <li>
-                    <a href="https://bluespacecraft.github.io/BlueSpaceSMP/#discord">Discord</a>
-                </li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#status-section">Status</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#officials">Officials</a></li>
+                <li><a href="#discord">Discord</a></li>
             </ul>
         </nav>
+
         <main>
-            <section class="hero hidden show" id="home">
+            <section class="hero" id="home">
                 <img src="./images/logo.png" class="server-logo" alt="Blue Space Craft logo">
                 <h1>Blue Space Craft</h1>
                 <p>A 24/7 Survival Multiplayer server for Java and Bedrock players. Build, trade, explore, fight, and create your own adventure.</p>
-                <div class="hero-badges" aria-label="Server highlights" bis_skin_checked="1">
+                <div class="hero-badges" aria-label="Server highlights">
                     <span>Java</span>
                     <span>Bedrock</span>
-                    <span>Cracked</span>
                     <span>24/7</span>
                     <span>No World Reset</span>
+                    <span>Cracked</span>
                 </div>
-                <div class="hero-buttons" bis_skin_checked="1">
+                <div class="hero-buttons">
                     <button type="button" onclick="openIPModal()">Copy Server IP</button>
                     <a href="https://discord.gg/vDdCxPYVeM" target="_blank" rel="noopener">Join Discord</a>
                 </div>
-                <a class="scroll-indicator" href="https://bluespacenetwork.github.io/BluespaceSMP/#status-section" aria-label="Scroll to server status">↓</a>
+                <a class="scroll-indicator" href="#status-section" aria-label="Scroll to server status">&darr;</a>
             </section>
-            <div class="pin-spacer" bis_skin_checked="1" style="order: 0; place-self: auto; grid-area: auto; z-index: auto; float: none; flex-shrink: 1; display: flex; margin: 0px; inset: 0px; position: relative; flex-basis: auto; overflow: visible; box-sizing: border-box; width: 1521px; height: 1855px; padding: 0px 0px 1113px;">
-                <section class="transition hidden show" style="translate: none; rotate: none; scale: none; inset: 0px auto auto 0px; margin: 0px; max-width: 1520.8px; width: 1520.8px; max-height: 742.4px; height: 742.4px; padding: 110px 121.662px; transform: translate(0px, 1113px);">
-                    <div class="transition-image" bis_skin_checked="1" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate3d(0px, 9.8953px, 0px) rotate(-17.4058deg) rotateY(-9.23636deg) rotateX(-6.72727deg) skew(1.47593deg, 0deg) scale(1.12, 1.12);">
-                        <img src="./images/transition1.png" alt="Blue Space Craft world preview">
-                        <div class="transition-overlay" bis_skin_checked="1" style="opacity: 1;">
-                            <h2>Explore Blue Space Craft</h2>
-                            <p>Your adventure begins here.</p>
-                        </div>
-                    </div>
-                </section>
-            </div>
-            <section class="server-status hidden" id="status-section">
-                <h2 style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">Live Server Status</h2>
-                <div class="status-card" bis_skin_checked="1">
-                    <div class="status-row" bis_skin_checked="1">
-                        <span>Status</span>
-                        <strong id="status">Offline</strong>
-                    </div>
-                    <div class="status-row" bis_skin_checked="1">
-                        <span>Players</span>
-                        <strong id="players">-</strong>
-                    </div>
-                    <div class="status-row" bis_skin_checked="1">
-                        <span>Version</span>
-                        <strong id="version">-</strong>
-                    </div>
-                </div>
-            </section>
-            <section class="about hidden" id="about">
-                <div class="about-content" bis_skin_checked="1">
+
+            <section class="about" id="about">
+                <div class="about-content">
                     <h2>Welcome to Blue Space Craft</h2>
                     <p>Looking for an SMP that does not disappear after a month? You have found it. Blue Space Craft supports Java and Bedrock Edition, with space for builders, explorers, traders, PvP players, and friends who just want a steady server to call home.</p>
                 </div>
             </section>
-            <section class="features hidden" id="features">
+
+            <section class="features" id="features">
                 <h2>Why Play Here?</h2>
-                <div class="feature-grid" bis_skin_checked="1">
-                    <article class="card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
+                <div class="feature-grid">
+                    <article class="card">
                         <span class="card-icon">🏡</span>
                         <h3>Player Economy</h3>
                         <p>Trade, own shops, and become one of the richest players.</p>
                     </article>
-                    <article class="card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <span class="card-icon">💼</span>
-                        <h3>Jobs</h3>
-                        <p>Earn money while mining, farming, fishing, and more.</p>
+                    <article class="card">
+                        <span class="card-icon">🔄</span>
+                        <h3>Multi-Version</h3>
+                        <p>Join easily from Minecraft 1.9 up to the latest version.</p>
                     </article>
-                    <article class="card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <span class="card-icon">🎁</span>
-                        <h3>Crates</h3>
-                        <p>Unlock rewards, useful items, and special surprises.</p>
+                    <article class="card">
+                        <span class="card-icon">&#10024;</span>
+                        <h3>Vanilla+</h3>
+                        <p>Enhanced survival gameplay that keeps the classic Minecraft feel.</p>
                     </article>
-                    <article class="card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
+                    <article class="card">
                         <span class="card-icon">🗺️</span>
                         <h3>Quests</h3>
                         <p>Complete adventures and exciting missions across the SMP.</p>
                     </article>
-                    <article class="card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
+                    <article class="card">
                         <span class="card-icon">⚔️</span>
                         <h3>PvP</h3>
                         <p>Challenge players whenever you are feeling brave.</p>
                     </article>
-                    <article class="card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
+                    <article class="card">
                         <span class="card-icon">🌍</span>
                         <h3>Crossplay</h3>
                         <p>Java and Bedrock players can play together.</p>
                     </article>
                 </div>
             </section>
-            <section class="official-banner hidden">
+
+            <section class="server-status" id="status-section">
+                <h2>Live Server Status</h2>
+                <div class="status-card">
+                    <div class="status-row">
+                        <span>Status</span>
+                        <strong id="status">Offline</strong>
+                    </div>
+                    <div class="status-row">
+                        <span>Players</span>
+                        <strong id="players">-</strong>
+                    </div>
+                    <div class="status-row">
+                        <span>Version</span>
+                        <strong id="version">-</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="official-banner">
                 <h2>Official Server Banner</h2>
                 <img src="./images/banner.jpg" alt="Blue Space Craft server banner">
             </section>
-            <section class="gallery hidden show" id="gallery">
-                <div class="section-heading" bis_skin_checked="1">
+
+            <section class="players" id="active-players">
+    <div style="text-align: center; margin-bottom: 32px;">
+        <h2 style="margin-bottom: 10px;">Most Active Players</h2>
+        <p style="color: #b7c0ca; font-size: 16px; margin: 0;">Join the server, play, and level up your stats to claim your spot on this leaderboard!</p>
+    </div>
+
+    <div class="player-grid">
+        <!-- Top Builder -->
+        <article class="player-card">
+            <img id="img-builder" src="https://mc-heads.net/avatar/Steve/100" alt="Top Builder">
+            <h3 id="name-builder">-</h3>
+            <p>Top Builder</p>
+            <div class="mini-lb" id="lb-builder"></div>
+        </article>
+
+        <!-- PvP Master -->
+        <article class="player-card">
+            <img id="img-pvp" src="https://mc-heads.net/avatar/Steve/100" alt="PvP Master">
+            <h3 id="name-pvp">-</h3>
+            <p>PvP Master</p>
+            <div class="mini-lb" id="lb-pvp"></div>
+        </article>
+
+        <!-- Explorer -->
+        <article class="player-card">
+            <img id="img-explorer" src="https://mc-heads.net/avatar/Steve/100" alt="Explorer">
+            <h3 id="name-explorer">-</h3>
+            <p>Explorer</p>
+            <div class="mini-lb" id="lb-explorer"></div>
+        </article>
+
+        <!-- Economy King -->
+        <article class="player-card">
+            <img id="img-economy" src="https://mc-heads.net/avatar/Steve/100" alt="Economy King">
+            <h3 id="name-economy">-</h3>
+            <p>Economy King</p>
+            <div class="mini-lb" id="lb-economy"></div>
+        </article>
+    </div>
+</section>
+
+            <section class="gallery" id="gallery">
+                <div class="section-heading">
                     <h2>Gallery</h2>
                     <p>Featured moments from the Blue Space Craft world.</p>
                 </div>
-                <div class="gallery-grid" bis_skin_checked="1">
-                    <button class="gallery-item active" type="button" data-image="images/effects/mountains.png">
-                        <img src="./images/mountains.png" alt="Blue Space Craft banner screenshot">
-                    </button>
-                    <button class="gallery-item" type="button" data-image="images/effects/ground.png">
-                        <img src="./images/ground.png" alt="Blue Space Craft transition screenshot">
-                    </button>
-                    <button class="gallery-item" type="button" data-image="images/effects/stars.png">
-                        <img src="./images/stars.png" alt="Blue Space Craft logo artwork">
-                    </button>
-                </div>
-                <div class="gallery-preview" bis_skin_checked="1">
+                <div class="gallery-preview">
                     <img id="galleryPreview" src="./images/mountains.png" alt="Selected Blue Space Craft gallery image">
                 </div>
-            </section>
-            <section class="players hidden show" id="active-players">
-                <h2>Most Active Players</h2>
-                <div class="player-grid">
-                    <article class="player-card">
-                        <img id="img-builder" src="https://mc-heads.net/avatar/Steve/100" alt="Top Builder">
-                        <h3 id="name-builder">-</h3>
-                        <p>Top Builder</p>
-                    </article>
-                    <article class="player-card">
-                        <img id="img-pvp" src="https://mc-heads.net/avatar/Steve/100" alt="PvP Master">
-                        <h3 id="name-pvp">-</h3>
-                        <p>PvP Master</p>
-                    </article>
-                    <article class="player-card">
-                        <img id="img-explorer" src="https://mc-heads.net/avatar/Steve/100" alt="Explorer">
-                        <h3 id="name-explorer">-</h3>
-                        <p>Explorer</p>
-                    </article>
-                    <article class="player-card">
-                        <img id="img-economy" src="https://mc-heads.net/avatar/Steve/100" alt="Economy King">
-                        <h3 id="name-economy">-</h3>
-                        <p>Economy King</p>
-                    </article>
+                <div class="gallery-grid">
+                    <button class="gallery-item active" type="button" data-image="./images/mountains.png">
+                        <img src="./images/mountains.png" alt="Blue Space Craft mountains">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/ground.png">
+                        <img src="./images/ground.png" alt="Blue Space Craft ground">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/stars.png">
+                        <img src="./images/stars.png" alt="Blue Space Craft stars">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/library.png">
+                        <img src="./images/library.png" alt="Library">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/spawn.png">
+                        <img src="./images/spawn.png" alt="Spawn">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/vil2.png">
+                        <img src="./images/vil2.png" alt="Village 2">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/laydown.png">
+                        <img src="./images/laydown.png" alt="Laydown">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/2.png">
+                        <img src="./images/2.png" alt="Gallery image 2">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/1.png">
+                        <img src="./images/1.png" alt="Gallery image 1">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/sharx.png">
+                        <img src="./images/sharx.png" alt="Sharx">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/end.png">
+                        <img src="./images/end.png" alt="End">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/meeting.png">
+                        <img src="./images/meeting.png" alt="Meeting">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/fog.png">
+                        <img src="./images/fog.png" alt="Fog">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/castle2.png">
+                        <img src="./images/castle2.png" alt="Castle 2">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/group2.png">
+                        <img src="./images/group2.png" alt="Group 2">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/group.png">
+                        <img src="./images/group.png" alt="Group">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/bscs4cc2.png">
+                        <img src="./images/bscs4cc2.png" alt="Blue Space Craft">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/phantom.png">
+                        <img src="./images/phantom.png" alt="Phantom">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/castle.png">
+                        <img src="./images/castle.png" alt="Castle">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/vil.png">
+                        <img src="./images/vil.png" alt="Village">
+                    </button>
+                    <button class="gallery-item" type="button" data-image="./images/Lake.png">
+                        <img src="./images/Lake.png" alt="Lake">
+                    </button>
                 </div>
             </section>
-            <section class="events hidden show">
-                <div class="section-heading" bis_skin_checked="1">
+
+            <section class="events" id="events">
+                <div class="section-heading">
                     <h2>Server Events</h2>
                     <p>Fresh activities for the community.</p>
                 </div>
-                <div class="event-list" bis_skin_checked="1">
+                <div class="event-list">
                     <article>
-                        <span>Weekly</span>
-                        <h3>Build Challenge</h3>
-                        <p>Show your best builds and compete for rewards.</p>
+                        <span>COMING SOON</span>
+                        <h3>The End Dimension Opens</h3>
+                        <p>The End is currently locked. Get ready as we unlock the dimension with fresh challenges and rare loot.</p>
                     </article>
                     <article>
-                        <span>Coming Soon</span>
-                        <h3>Community Boss Fight</h3>
-                        <p>Team up, gear up, and defeat a special event boss.</p>
+                        <span>Monthly event</span>
+                        <h3>Build Competition</h3>
+                        <p>Show off your best builds, let the community vote, and claim top prizes.</p>
                     </article>
                     <article>
-                        <span>Next Update</span>
-                        <h3>Changelog Section</h3>
-                        <p>Website updates and server changes will appear here.</p>
+                        <span>coming soon</span>
+                        <h3>Treasure Hunt</h3>
+                        <p>Follow hidden clues across the map to discover secret chests and rare loot.</p>
                     </article>
                 </div>
             </section>
-            <section class="discord hidden show" id="discord">
-                <div bis_skin_checked="1">
+
+            <section class="discord" id="discord">
+                <div>
                     <h2>Join the Community</h2>
                     <p>Chat with players, get announcements, report issues, and stay close to every Blue Space Craft update.</p>
                 </div>
-                <div class="discord-actions" bis_skin_checked="1">
+                <div class="discord-actions">
                     <a href="https://discord.gg/qKcyT4TAtZ" target="_blank" rel="noopener">Join Discord</a>
                     <button type="button" onclick="openIPModal()">Copy IP</button>
                 </div>
             </section>
-            <section class="faq hidden show" id="contact">
-                <div class="section-heading" bis_skin_checked="1">
+
+            <section class="faq" id="contact">
+                <div class="section-heading">
                     <h2>Quick Join Guide</h2>
                     <p>Use the IP above and start your survival story &#8212; and hop in our Discord anytime!</p>
                 </div>
-                <div class="faq-grid" bis_skin_checked="1">
+                <div class="faq-grid">
                     <article>
                         <h3>Can Java and Bedrock play together?</h3>
                         <p>Yes. Blue Space Craft supports both editions.</p>
@@ -245,119 +387,103 @@
                     </article>
                 </div>
             </section>
-            <section class="officials hidden show" id="officials">
-                <div class="section-heading" bis_skin_checked="1">
+
+            <section class="officials" id="officials">
+                <div class="section-heading">
                     <h2>Officials</h2>
                     <p>Meet the Blue Space Staff. The Owners and Moderators of BSC</p>
                 </div>
-                <div class="officials-grid" id="officialsGrid" aria-label="Blue Space Craft officials" bis_skin_checked="1">
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="PrismGlow 3D Minecraft skin" data-engine="three.js r156" width="337" height="393" style="touch-action: none; width: 270px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>PrismGlow.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <div class="official-roles" bis_skin_checked="1">
-                            <span class="official-role official-role-owner">Owner</span>
-                        </div>
-                        <h3>PrismGlow</h3>
-                        <p>In-game name: <strong>PrismGlow</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="Thor_Advait 3D Minecraft skin" data-engine="three.js r156" width="337" height="393" style="touch-action: none; width: 270px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>Thor_Advait.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <div class="official-roles" bis_skin_checked="1">
-                            <span class="official-role official-role-owner">Owner</span>
-                        </div>
-                        <h3>Thorium</h3>
-                        <p>In-game name: <strong>Thor_Advait</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="ATRAPomegranate 3D Minecraft skin" data-engine="three.js r156" width="337" height="393" style="touch-action: none; width: 270px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>ATRAPomegranate.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <span class="official-role official-role-owner">Owner</span><span class="official-role official-role-web-developer">Web Developer</span>
-                        <div class="official-roles" bis_skin_checked="1"></div>
-                        <h3>ATRA</h3>
-                        <p>In-game name: <strong>ATRAPomegranate</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="TurningDoom 3D Minecraft skin" data-engine="three.js r156" width="297" height="393" style="touch-action: none; width: 238px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>TurningDoom.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <span class="official-role official-role-owner">Owner</span>
-                        <div class="official-roles" bis_skin_checked="1"></div>
-                        <h3>D22</h3>
-                        <p>In-game name: <strong>TurningDoom</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="cececeh 3D Minecraft skin" data-engine="three.js r156" width="297" height="393" style="touch-action: none; width: 238px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>cececeh.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <span class="official-role official-role-manager">Manager</span>
-                        <div class="official-roles" bis_skin_checked="1"></div>
-                        <h3>cece</h3>
-                        <p>In-game name: <strong>cececeh</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="Wanzy_ 3D Minecraft skin" data-engine="three.js r156" width="297" height="393" style="touch-action: none; width: 238px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>Wanzy_.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <div class="official-roles" bis_skin_checked="1">
-                            <span class="official-role official-role-manager">Manager</span>
-                        </div>
-                        <h3>Wanzy</h3>
-                        <p>In-game name: <strong>Wanzy_</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="BitSapphire30 3D Minecraft skin" data-engine="three.js r156" width="297" height="393" style="touch-action: none; width: 238px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>BitSapphire.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <div class="official-roles" bis_skin_checked="1">
-                            <span class="official-role official-role-manager">Manager</span>
-                        </div>
-                        <h3>BitSapphire</h3>
-                        <p>In-game name: <strong>BitSapphire30</strong></p>
-                    </article>
-                    <article class="official-card" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 70px);">
-                        <div class="official-skin-stage" bis_skin_checked="1">
-                            <canvas class="official-skin-canvas" aria-label="CryptexDev 3D Minecraft skin" data-engine="three.js r156" width="297" height="393" style="touch-action: none; width: 238px; height: 315px;"></canvas>
-                            <div class="skin-fallback" bis_skin_checked="1">Add <strong>CryptexDev.png</strong> inside <strong>images/skin</strong> to show this 3D skin.
-                            </div>
-                        </div>
-                        <span class="official-role official-role-manager">Manager</span>
-                        <div class="official-roles" bis_skin_checked="1"></div>
-                        <h3>SidistiC</h3>
-                        <p>In-game name: <strong>SidistiC07</strong></p>
-                    </article>
-                </div>
+                <div class="officials-grid" id="officialsGrid" aria-label="Blue Space Craft officials"></div>
             </section>
         </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-container">
+                <!-- Brand & Description -->
+                <div class="footer-col footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <img src="./images/logo.png" alt="Blue Space Craft Logo">
+                        <span>Blue Space Craft</span>
+                    </a>
+                    <p>A 24/7 Survival Multiplayer server for Java and Bedrock players. Build, trade, explore, and create your own adventure.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#status-section">Server Status</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#officials">Officials</a></li>
+                    </ul>
+                </div>
+
+                <!-- Server Info -->
+                <div class="footer-col">
+                    <h4>Server Info</h4>
+                    <div class="footer-ip-list">
+                        <button type="button" class="footer-ip-btn" onclick="copyJavaIP()">
+                            <span>Java:</span> bluespace.azelhost.in
+                        </button>
+                        <button type="button" class="footer-ip-btn" onclick="copyBedrockIP()">
+                            <span>Bedrock:</span> play.azelhost.in:45631
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <div class="footer-socials">
+                        <!-- Discord -->
+                        <a href="https://discord.gg/vDdCxPYVeM" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                        </a>
+                        <!-- YouTube -->
+                        <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                        <!-- TikTok -->
+                        <a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                        </a>
+                        <!-- GitHub -->
+                        <a href="https://github.com/bluespacecraft/BlueSpaceSMP" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>Blue Space Craft</strong>. All rights reserved.</p>
+                <p class="footer-disclaimer">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+            </div>
+        </footer>
+
         <!-- IP Modal -->
-        <div id="ipModal" class="ip-modal" bis_skin_checked="1">
-            <div class="ip-modal-overlay" onclick="closeIPModal()" bis_skin_checked="1"></div>
-            <div class="ip-modal-content" bis_skin_checked="1">
+        <div id="ipModal" class="ip-modal">
+            <div class="ip-modal-overlay" onclick="closeIPModal()"></div>
+            <div class="ip-modal-content">
                 <button type="button" class="modal-close" onclick="closeIPModal()">×</button>
-                <div class="ip-grid" bis_skin_checked="1">
-                    <div class="ip-box" bis_skin_checked="1">
+                <div class="ip-grid">
+                    <div class="ip-box">
                         <h2>Java Edition</h2>
                         <p id="javaip">bluespace.azelhost.in</p>
                         <button type="button" onclick="copyJavaIP()">Copy Java IP</button>
                     </div>
-                    <div class="ip-box" bis_skin_checked="1">
+                    <div class="ip-box">
                         <h2>Bedrock Edition</h2>
                         <p id="bedrockip">play.azelhost.in</p>
                         <p class="port">45631</p>
@@ -366,57 +492,29 @@
                 </div>
             </div>
         </div>
+
         <script src="./Blue Space Craft SMP_files/skinview3d.bundle.js.download"></script>
         <script src="script.js"></script>
         <script>
-        // IP Modal Functions
-        function openIPModal() {
-            const modal = document.getElementById('ipModal');
-            modal.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeIPModal() {
-            const modal = document.getElementById('ipModal');
-            modal.classList.remove('active');
-            document.body.style.overflow = 'auto';
-        }
-
-        // Close modal on Escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeIPModal();
+            // IP Modal Functions
+            function openIPModal() {
+                const modal = document.getElementById('ipModal');
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
             }
-        });
 
-        // Copy IP functions
-        function copyJavaIP() {
-            const javaIP = document.getElementById('javaip').textContent;
-            navigator.clipboard.writeText(javaIP).then(() => {
-                showToast('Java IP copied to clipboard!');
-            }).catch(() => {
-                showToast('Failed to copy IP');
+            function closeIPModal() {
+                const modal = document.getElementById('ipModal');
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+
+            // Close modal on Escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeIPModal();
+                }
             });
-        }
-
-        function copyBedrockIP() {
-            const bedrockIP = document.getElementById('bedrockip').textContent;
-            navigator.clipboard.writeText(bedrockIP).then(() => {
-                showToast('Bedrock IP copied to clipboard!');
-            }).catch(() => {
-                showToast('Failed to copy IP');
-            });
-        }
-
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            toast.textContent = message;
-            toast.style.display = 'block';
-            setTimeout(() => {
-                toast.style.display = 'none';
-            }, 2000);
-        }
-    </script>
-        <div id="extension-pddjl" bis_skin_checked="1"></div>
+        </script>
     </body>
 </html>
