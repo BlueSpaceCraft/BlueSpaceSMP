@@ -504,7 +504,7 @@ nav a:hover {
 }
 
 .gallery-item {
-    flex: 0 0 260px; 
+    flex: 0 0 260px;
     padding: 0;
     min-height: auto;
     border: 2px solid transparent;
@@ -932,6 +932,7 @@ nav a:hover {
         bottom: 16px;
     }
 }
+
 .site-footer {
     position: relative;
     background: linear-gradient(180deg, #07101c 0%, #050b14 100%);
@@ -1104,6 +1105,7 @@ nav a:hover {
         text-align: center;
     }
 }
+
 /* Mini leaderboard (#2 to #5) directly inside each card */
 .mini-lb {
     margin-top: 18px;
@@ -1161,9 +1163,24 @@ nav a:hover {
     color: rgba(183, 192, 202, 0.85);
     white-space: nowrap;
 }
+
 .player-card .mini-lb-avatar {
     width: 24px !important;
     height: 24px !important;
     border-radius: 4px;
     margin: 0;
+}
+/* Use the actual class name of your cards grid container */
+.features-grid,
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.features-grid > *,
+.why-grid > * {
+  margin-top: 0 !important;
+  height: 100%;
 }
