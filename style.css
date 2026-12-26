@@ -411,9 +411,11 @@ nav a:hover {
 }
 
 .feature-grid {
+    display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     max-width: 1120px;
     margin: 0 auto;
+    gap: 24px;
     align-items: stretch;
 }
 
@@ -423,7 +425,6 @@ nav a:hover {
     opacity: 1 !important;
     transform: none !important;
     filter: none !important;
-    animation: none !important;
     transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.25s ease;
 }
 
@@ -785,15 +786,16 @@ nav a:hover {
 }
 
 .hidden {
-    opacity: 1;
-    transform: none;
-    filter: none;
+    opacity: 0;
+    transform: translateY(55px) scale(0.97);
+    filter: blur(4px);
+    transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.85s ease;
 }
 
 .show {
     opacity: 1;
-    transform: none;
-    filter: none;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
 }
 
 .stars {
