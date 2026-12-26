@@ -1,1 +1,44 @@
-{"builder":{"name":"ATRAPomegranate","skin":"4748c4e7e7e7fba651d730fa694857b9948299dc8fb87225f2862e58c4e99144"},"pvp":{"name":"Thor_Advait","skin":"Thor_Advait"},"explorer":{"name":"ATRAPomegranate","skin":"4748c4e7e7e7fba651d730fa694857b9948299dc8fb87225f2862e58c4e99144"},"economy":{"name":"ATRAPomegranate","skin":"ATRAPomegranate"}}
+{
+  "builder": {
+    "name": "PrismGlow",
+    "skin": "PrismGlow"
+  },
+  "pvp": {
+    "name": "Thor_Advait",
+    "skin": "Thor_Advait"
+  },
+  "explorer": {
+    "name": "SidistiC07",
+    "skin": "SidistiC07"
+  },
+  "economy": {
+    "name": "ATRAPomegranate",
+    "skin": "ATRAPomegranate"
+  },
+  "leaderboards": {
+    "builder": [
+      { "name": "D22", "skin": "TurningDoom", "value": "14,200 blocks" },
+      { "name": "cece", "skin": "cececeh", "value": "11,850 blocks" },
+      { "name": "Wanzy", "skin": "Wanzy_", "value": "9,400 blocks" },
+      { "name": "BitSapphire", "skin": "BitSapphire30", "value": "7,920 blocks" }
+    ],
+    "pvp": [
+      { "name": "ATRA", "skin": "ATRAPomegranate", "value": "42 kills" },
+      { "name": "PrismGlow", "skin": "PrismGlow", "value": "31 kills" },
+      { "name": "SidistiC", "skin": "SidistiC07", "value": "25 kills" },
+      { "name": "Wanzy", "skin": "Wanzy_", "value": "19 kills" }
+    ],
+    "explorer": [
+      { "name": "BitSapphire", "skin": "BitSapphire30", "value": "120k blocks" },
+      { "name": "D22", "skin": "TurningDoom", "value": "98k blocks" },
+      { "name": "cece", "skin": "cececeh", "value": "74k blocks" },
+      { "name": "Thorium", "skin": "Thor_Advait", "value": "61k blocks" }
+    ],
+    "economy": [
+      { "name": "PrismGlow", "skin": "PrismGlow", "value": "$85,400" },
+      { "name": "Wanzy", "skin": "Wanzy_", "value": "$62,150" },
+      { "name": "Thorium", "skin": "Thor_Advait", "value": "$48,900" },
+      { "name": "D22", "skin": "TurningDoom", "value": "$31,200" }
+    ]
+  }
+}
